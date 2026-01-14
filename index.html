@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+  <title>Frontend Mentor | Product preview card component</title>
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen bg-orange-100">
+  <div class="container flex flex-col w-[700px] bg-white gap-3 rounded-lg shadow-lg md:flex-row">
+    <div class="leftside">
+      <img class="rounded-l-lg hidden md:flex" src="images/image-product-desktop.jpg" alt="">
+      <img class="md:hidden rounded-t-lg" src="images/image-product-mobile.jpg" alt="">
+    </div>
+    <div class="rightside"> 
+      <p class="tracking-widest font-mono text-gray-600 mb-4">Perfume</p>
+      <p class="font-bold font-serif text-5xl mb-3">Gabrielle <br> Essence Eau <br> De Parfum</p>
+      <p class="text-gray-500 font-sans mb-3">A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+      Perfumer-Creator for the House of CHANEL.</p>
+      <p class="price text-green-900 font-serif text-4xl">$149.99 <span class="old-price text-black font-sans text-lg">$169.99</span></p>
+      <button class="add-to-cart"> <img src="images/icon-cart.svg" alt="">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Perfume
+
+  Gabrielle Essence Eau De Parfum
+
+  A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+  Perfumer-Creator for the House of CHANEL.
+
+  $149.99
+  $169.99
+
+  Add to Cart -->
+</body>
+</html>
